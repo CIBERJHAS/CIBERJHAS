@@ -29,3 +29,9 @@
 [Stats](https://github-readme-stats.vercel.app/api?username=CIBERJHAS&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 [Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CIBERJHAS&layout=compact&theme=tokyonight&hide_border=true)
 [Streak](https://github-readme-streak-stats.herokuapp.com/?user=CIBERJHAS&theme=tokyonight&hide_border=true)
+
+### 📊 Minhas Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=CIBERJHAS&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CIBERJHAS&layout=compact&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=CIBERJHAS&theme=tokyonight&hide_border=true)
